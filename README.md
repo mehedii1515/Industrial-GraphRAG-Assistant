@@ -1,4 +1,4 @@
-"# Industrial GraphRAG Assistant
+"# Industrial GraphRAG Assistant""
 
 A **Graph-Enhanced Retrieval-Augmented Generation (RAG)** system that combines knowledge graphs with LLMs for intelligent document retrieval and question-answering.
 
